@@ -1,0 +1,50 @@
+instance: 1
+method: FIFO, makespan: 437.0, time: 0.08409357070922852
+method: MOR, makespan: 440.0, time: 0.08452248573303223
+method: SPT, makespan: 398.0, time: 0.08314990997314453
+method: MWKR, makespan: 394.0, time: 0.08398103713989258
+instance: 2
+method: FIFO, makespan: 456.0, time: 0.08968257904052734
+method: MOR, makespan: 418.0, time: 0.08889985084533691
+method: SPT, makespan: 382.0, time: 0.08722805976867676
+method: MWKR, makespan: 380.0, time: 0.0887906551361084
+instance: 3
+method: FIFO, makespan: 823.0, time: 0.2546205520629883
+method: MOR, makespan: 760.0, time: 0.26529407501220703
+method: SPT, makespan: 783.0, time: 0.2516791820526123
+method: MWKR, makespan: 775.0, time: 0.25661659240722656
+instance: 4
+method: FIFO, makespan: 464.0, time: 0.1485607624053955
+method: MOR, makespan: 499.0, time: 0.14891624450683594
+method: SPT, makespan: 483.0, time: 0.14855337142944336
+method: MWKR, makespan: 522.0, time: 0.14839839935302734
+instance: 5
+method: FIFO, makespan: 613.0, time: 0.15830326080322266
+method: MOR, makespan: 577.0, time: 0.15877342224121094
+method: SPT, makespan: 601.0, time: 0.15713930130004883
+method: MWKR, makespan: 581.0, time: 0.1585543155670166
+instance: 6
+method: FIFO, makespan: 960.0, time: 0.26899147033691406
+method: MOR, makespan: 865.0, time: 0.26937198638916016
+method: SPT, makespan: 847.0, time: 0.2656872272491455
+method: MWKR, makespan: 972.0, time: 0.27008748054504395
+instance: 7
+method: FIFO, makespan: 762.0, time: 0.16351914405822754
+method: MOR, makespan: 763.0, time: 0.16277718544006348
+method: SPT, makespan: 740.0, time: 0.16130948066711426
+method: MWKR, makespan: 666.0, time: 0.16342878341674805
+instance: 8
+method: FIFO, makespan: 1721.0, time: 0.4336528778076172
+method: MOR, makespan: 1711.0, time: 0.43311238288879395
+method: SPT, makespan: 1500.5, time: 0.42912983894348145
+method: MWKR, makespan: 1436.0, time: 0.43156003952026367
+instance: 9
+method: FIFO, makespan: 1529.0, time: 0.4660978317260742
+method: MOR, makespan: 1555.0, time: 0.4700303077697754
+method: SPT, makespan: 1459.0, time: 0.46013402938842773
+method: MWKR, makespan: 1556.5, time: 0.468015193939209
+instance: 10
+method: FIFO, makespan: 1595.5, time: 0.5422897338867188
+method: MOR, makespan: 1551.0, time: 0.5436868667602539
+method: SPT, makespan: 1558.5, time: 0.5378081798553467
+method: MWKR, makespan: 1465.0, time: 0.5427055358886719

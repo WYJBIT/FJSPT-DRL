@@ -1,0 +1,150 @@
+instance: 1
+method: FIFO, makespan: 149.0, time: 0.10745120048522949
+method: MOR, makespan: 148.0, time: 0.10532593727111816
+method: SPT, makespan: 177.0, time: 0.10562634468078613
+method: MWKR, makespan: 138.0, time: 0.10496735572814941
+instance: 2
+method: FIFO, makespan: 155.0, time: 0.11666512489318848
+method: MOR, makespan: 146.0, time: 0.1136322021484375
+method: SPT, makespan: 152.0, time: 0.11066603660583496
+method: MWKR, makespan: 129.0, time: 0.11511611938476562
+instance: 3
+method: FIFO, makespan: 254.0, time: 0.41648077964782715
+method: MOR, makespan: 248.0, time: 0.4226870536804199
+method: SPT, makespan: 326.0, time: 0.4120047092437744
+method: MWKR, makespan: 252.0, time: 0.4179537296295166
+instance: 4
+method: FIFO, makespan: 147.0, time: 0.24513673782348633
+method: MOR, makespan: 135.0, time: 0.24325871467590332
+method: SPT, makespan: 167.0, time: 0.24238991737365723
+method: MWKR, makespan: 148.0, time: 0.24571895599365234
+instance: 5
+method: FIFO, makespan: 328.0, time: 0.2675197124481201
+method: MOR, makespan: 303.0, time: 0.19800686836242676
+method: SPT, makespan: 394.0, time: 0.23060822486877441
+method: MWKR, makespan: 313.0, time: 0.22649836540222168
+instance: 6
+method: FIFO, makespan: 197.0, time: 0.8149099349975586
+method: MOR, makespan: 199.0, time: 0.7272913455963135
+method: SPT, makespan: 193.5, time: 0.7065434455871582
+method: MWKR, makespan: 186.5, time: 0.7125973701477051
+instance: 7
+method: FIFO, makespan: 300.0, time: 0.2172079086303711
+method: MOR, makespan: 289.0, time: 0.21687960624694824
+method: SPT, makespan: 372.0, time: 0.21337389945983887
+method: MWKR, makespan: 322.0, time: 0.21692228317260742
+instance: 8
+method: FIFO, makespan: 823.0, time: 0.9589464664459229
+method: MOR, makespan: 864.0, time: 0.9712364673614502
+method: SPT, makespan: 903.5, time: 0.9607264995574951
+method: MWKR, makespan: 843.0, time: 0.9641275405883789
+instance: 9
+method: FIFO, makespan: 418.0, time: 1.0912282466888428
+method: MOR, makespan: 408.5, time: 1.1190893650054932
+method: SPT, makespan: 626.0, time: 1.121429681777954
+method: MWKR, makespan: 386.0, time: 1.0931081771850586
+instance: 10
+method: FIFO, makespan: 327.0, time: 1.9093167781829834
+method: MOR, makespan: 307.5, time: 1.9725823402404785
+method: SPT, makespan: 442.0, time: 1.911674976348877
+method: MWKR, makespan: 322.0, time: 1.9889843463897705
+instance: 1
+method: FIFO, makespan: 211.0, time: 0.09541153907775879
+method: MOR, makespan: 209.0, time: 0.09452986717224121
+method: SPT, makespan: 208.0, time: 0.09415173530578613
+method: MWKR, makespan: 223.0, time: 0.09586405754089355
+instance: 2
+method: FIFO, makespan: 219.0, time: 0.10210442543029785
+method: MOR, makespan: 227.0, time: 0.10237646102905273
+method: SPT, makespan: 215.0, time: 0.10100579261779785
+method: MWKR, makespan: 201.0, time: 0.10148739814758301
+instance: 3
+method: FIFO, makespan: 288.0, time: 0.3679087162017822
+method: MOR, makespan: 274.0, time: 0.3715841770172119
+method: SPT, makespan: 387.0, time: 0.3577251434326172
+method: MWKR, makespan: 288.0, time: 0.3730137348175049
+instance: 4
+method: FIFO, makespan: 186.0, time: 0.21286821365356445
+method: MOR, makespan: 176.0, time: 0.21922922134399414
+method: SPT, makespan: 192.0, time: 0.21013784408569336
+method: MWKR, makespan: 170.0, time: 0.21216607093811035
+instance: 5
+method: FIFO, makespan: 415.0, time: 0.1718432903289795
+method: MOR, makespan: 394.0, time: 0.17326116561889648
+method: SPT, makespan: 465.0, time: 0.16473627090454102
+method: MWKR, makespan: 400.0, time: 0.16736960411071777
+instance: 6
+method: FIFO, makespan: 216.5, time: 0.5813958644866943
+method: MOR, makespan: 210.5, time: 0.5840263366699219
+method: SPT, makespan: 204.5, time: 0.5790576934814453
+method: MWKR, makespan: 198.0, time: 0.5790970325469971
+instance: 7
+method: FIFO, makespan: 399.0, time: 0.1969003677368164
+method: MOR, makespan: 382.0, time: 0.1947193145751953
+method: SPT, makespan: 394.0, time: 0.1903378963470459
+method: MWKR, makespan: 362.0, time: 0.193892240524292
+instance: 8
+method: FIFO, makespan: 807.0, time: 0.8143377304077148
+method: MOR, makespan: 906.0, time: 0.8196704387664795
+method: SPT, makespan: 924.5, time: 0.8138000965118408
+method: MWKR, makespan: 859.0, time: 0.8237135410308838
+instance: 9
+method: FIFO, makespan: 454.0, time: 0.874459981918335
+method: MOR, makespan: 427.5, time: 0.8828344345092773
+method: SPT, makespan: 624.0, time: 0.8617258071899414
+method: MWKR, makespan: 422.5, time: 0.8811643123626709
+instance: 10
+method: FIFO, makespan: 345.5, time: 1.539137840270996
+method: MOR, makespan: 330.0, time: 1.54256272315979
+method: SPT, makespan: 527.0, time: 1.5266525745391846
+method: MWKR, makespan: 327.5, time: 1.5392484664916992
+instance: 1
+method: FIFO, makespan: 139.0, time: 0.11589932441711426
+method: MOR, makespan: 128.0, time: 0.11489272117614746
+method: SPT, makespan: 162.0, time: 0.11418771743774414
+method: MWKR, makespan: 132.0, time: 0.11434102058410645
+instance: 2
+method: FIFO, makespan: 132.0, time: 0.12339472770690918
+method: MOR, makespan: 127.0, time: 0.12543129920959473
+method: SPT, makespan: 148.0, time: 0.12210965156555176
+method: MWKR, makespan: 108.0, time: 0.1250777244567871
+instance: 3
+method: FIFO, makespan: 252.0, time: 0.4766707420349121
+method: MOR, makespan: 245.0, time: 0.47704124450683594
+method: SPT, makespan: 288.0, time: 0.46645045280456543
+method: MWKR, makespan: 237.0, time: 0.47878527641296387
+instance: 4
+method: FIFO, makespan: 138.0, time: 0.27359628677368164
+method: MOR, makespan: 131.0, time: 0.27576708793640137
+method: SPT, makespan: 154.0, time: 0.2706577777862549
+method: MWKR, makespan: 127.0, time: 0.27503108978271484
+instance: 5
+method: FIFO, makespan: 328.0, time: 0.18739843368530273
+method: MOR, makespan: 303.0, time: 0.18651223182678223
+method: SPT, makespan: 394.0, time: 0.18597841262817383
+method: MWKR, makespan: 313.0, time: 0.18844199180603027
+instance: 6
+method: FIFO, makespan: 216.5, time: 0.8564708232879639
+method: MOR, makespan: 196.0, time: 0.8537981510162354
+method: SPT, makespan: 193.0, time: 0.8510522842407227
+method: MWKR, makespan: 199.0, time: 0.8563446998596191
+instance: 7
+method: FIFO, makespan: 254.0, time: 0.2445685863494873
+method: MOR, makespan: 289.0, time: 0.24405169486999512
+method: SPT, makespan: 325.0, time: 0.23826265335083008
+method: MWKR, makespan: 264.0, time: 0.24088430404663086
+instance: 8
+method: FIFO, makespan: 915.5, time: 1.168677806854248
+method: MOR, makespan: 836.0, time: 1.1708993911743164
+method: SPT, makespan: 892.5, time: 1.1622560024261475
+method: MWKR, makespan: 843.0, time: 1.176241159439087
+instance: 9
+method: FIFO, makespan: 415.5, time: 1.2862145900726318
+method: MOR, makespan: 393.5, time: 1.2852811813354492
+method: SPT, makespan: 580.0, time: 1.2658567428588867
+method: MWKR, makespan: 390.5, time: 1.2894856929779053
+instance: 10
+method: FIFO, makespan: 324.0, time: 2.39247727394104
+method: MOR, makespan: 309.0, time: 2.3969337940216064
+method: SPT, makespan: 463.0, time: 2.3708765506744385
+method: MWKR, makespan: 309.0, time: 2.3990888595581055
